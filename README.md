@@ -108,7 +108,7 @@ cd sentinel_agent
 pip install -r requirements.txt
 
 # Set environment variables
-export ANTHROPIC_API_KEY="your-anthropic-key"
+export GROQ_API_KEY="your-groq-key"
 export SENTINEL_MEM_KEY="your-secret-memory-key"   # AES key for memory encryption
 ```
 
@@ -218,7 +218,7 @@ sentinel_agent/
 
 ---
 
-*Built for: Dr. Abdullahi | SentinelAgent Research Project*
+*| SentinelAgent Research Project*
 =======
 # SentinelAgent
 Privacy-Preserving Agentic AI with Intrusion-Aware Reasoning
